@@ -255,14 +255,16 @@ We wanted to see how easily someone could pick up Raspberry Jam and what they wo
 
 ## 6. Final Demo
 Here is the video of our final demo! Be sure that the video player is unmuted when playing the video.
+
 https://github.com/user-attachments/assets/42d2a225-2a47-4e6f-9a46-808104e0171c
 
 Here is how the setup looks!
+
 ![alt text](setup.jpeg)
 
 Here is a video of people using it during demo day!
-https://github.com/user-attachments/assets/36bdcba0-5d51-420a-8ebb-ccb93ea2eb57
 
+https://github.com/user-attachments/assets/36bdcba0-5d51-420a-8ebb-ccb93ea2eb57
 
 
 ### Running the deck
